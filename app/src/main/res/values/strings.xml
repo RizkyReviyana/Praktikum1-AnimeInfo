@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Anime Info</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="birth_day">Birth Date</string>
+    <string name="country">Country</string>
+    <string name="apply">Apply</string>
+    <string name="one_piece">One Piece</string>
+    <string name="rent">Rent</string>
+    <string name="buy">Buy</string>
+    <string name="rating">4,9</string>
+    <string name="type">Family</string>
+    <string name="percentage">97%</string>
+    <string name="familiarity">Similar</string>
+    <string name="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ac feugiat nisl. Nam condimentum rutrum lectus in tristique. In maximus purus elit, a ultricies nunc finibus quis. Morbi consequat arcu est, id vehicula quam dignissim vehicula. Vestibulum dignissim sagittis luctus. Nulla efficitur facilisis ante ut rutrum. Nulla vestibulum pulvinar mauris, et porttitor eros gravida quis. Suspendisse cursus pulvinar purus porta rutrum. Sed suscipit lacus sed magna pulvinar, ac gravida nulla fringilla. Praesent tristique malesuada ullamcorper. Pellentesque tincidunt ex in justo congue pulvinar. Phasellus convallis nibh vitae posuere accumsan. Fusce interdum neque metus, a suscipit justo fringilla non. Curabitur luctus sapien ut faucibus sodales.\n\nEtiam nec felis id arcu facilisis laoreet ut vitae arcu. Vestibulum volutpat vestibulum justo et pulvinar. Aenean quis placerat turpis, eget hendrerit felis. Proin vestibulum neque vel lacus rutrum tincidunt. Donec id quam eu quam elementum dapibus id at ipsum. Aliquam volutpat, augue sed ultricies hendrerit, nisl nisi pretium lectus, at tincidunt nisl enim in purus. Maecenas quis blandit lacus. Fusce tempor fermentum libero, nec mollis metus lacinia sit amet.\n\nNulla scelerisque nibh in nulla bibendum tristique. Donec dapibus lorem erat, quis pulvinar turpis porttitor sit amet. Curabitur egestas neque at nisl pellentesque luctus. Nunc vitae ex ante. Duis sollicitudin nisl varius urna consectetur fermentum. Integer vulputate ipsum non dapibus mattis. Curabitur ornare hendrerit orci eu convallis. Pellentesque non arcu id risus faucibus lobortis. Morbi feugiat dolor viverra, tempus neque efficitur, tincidunt erat. Vivamus mollis a sem nec molestie. In dapibus urna ac purus venenatis, eu aliquam odio semper.\n\nIn blandit eu magna id ornare. Suspendisse quis ipsum quis dolor condimentum luctus aliquet quis risus. Nam vel pharetra libero. Vestibulum feugiat euismod laoreet. Aliquam eu neque eu turpis fermentum dapibus aliquam ac turpis. Sed vestibulum ultricies gravida. Vestibulum id elit eget erat iaculis convallis nec finibus risus.\n\nDuis auctor egestas congue. Fusce eu convallis quam, at placerat arcu. Praesent suscipit lorem eu congue commodo. Ut tempus risus ligula. Aliquam erat volutpat. Quisque eu turpis auctor, faucibus tellus eu, hendrerit mauris. Nunc vitae dui non massa blandit eleifend. Quisque dignissim ex quam, quis tempor urna imperdiet in. Curabitur rutrum posuere aliquam. Aliquam laoreet aliquet massa nec ultrices. Praesent in quam efficitur, suscipit justo sit amet, bibendum metus. Ut nec facilisis nisi, ut elementum velit. Sed sed mi leo. Sed non dolor neque.</string>
+</resources>
